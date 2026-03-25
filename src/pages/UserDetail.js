@@ -8,7 +8,7 @@ const UserDetail = () => {
   const [user, setUser] = useState(null);
 
   useEffect(() => {
-    fetchUserById(id).then((res) => setUser(res.data));
+    fetchUserById(id).then((data) => setUser(data));
   }, [id]);
 
   if (!user)
